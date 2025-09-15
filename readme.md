@@ -41,6 +41,7 @@
 ### 📂 Repository Structure  
 ```plaintext
 Blinkit-Data-Analytics/
-│-- data/blinkit_data.csv   # Dataset
+│-- data/blinkit_data.csv                      # Dataset
 │-- Exploratory Data Analysis.ipynb            # Jupyter notebook
-│-- README.md               # Project documentation
+│-- README.md                                  # Project documentation
+
